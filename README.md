@@ -1,16 +1,20 @@
 ## 👋 Привет, я Юлия
 
-🧑‍💻 будущий Data Scientist
+### 🧑‍💻 будущий Data Scientist
+
 
 📍Новочебоксарск, Россия
 📧 yalka0556@mail.ru
-🔗 [LinkedIn(ссылка)| Telegram(https://t.me/VJuliaV27)]
+🔗 [LinkedIn](ссылка) | [Telegram](https://t.me/VJuliaV27)
+
+---
 
 ## Технический стек
-Область | Инструменты
-|** 🐍Языки**|Python, SQL|
-|**📊 DS/ML**| Pandas, NumPy, Scikit-learn, XGBoost|
-| **🧠 Deep Learning** | PyTorch, TensorFlow|
+|Область | Инструменты|
+|--------|------------|
+| ** 🐍Языки** | Python, SQL |
+| **📊 DS/ML** | Pandas, NumPy, Scikit-learn, XGBoost |
+| **🧠 Deep Learning** | PyTorch, TensorFlow 
 | **⚙️ MLOps** | Docker, PostgreSQL |
 | **📈 Визуализация** | Matplotlib, Seaborn, Plotly |
 
