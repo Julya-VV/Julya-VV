@@ -1,16 +1,27 @@
-## Hi there 👋
+## 👋 Привет, я Юлия
 
-<!--
-**Julya-VV/Julya-VV** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+🧑‍💻 будущий Data Scientist
 
-Here are some ideas to get you started:
+📍Новочебоксарск, Россия
+📧 yalka0556@mail.ru
+🔗 [LinkedIn(ссылка)| Telegram(https://t.me/VJuliaV27)]
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+## Технический стек
+Область | Инструменты
+|** 🐍Языки**|Python, SQL|
+|**📊 DS/ML**| Pandas, NumPy, Scikit-learn, XGBoost|
+| **🧠 Deep Learning** | PyTorch, TensorFlow|
+| **⚙️ MLOps** | Docker, PostgreSQL |
+| **📈 Визуализация** | Matplotlib, Seaborn, Plotly |
+
+
+## 🚀 Ключевые проекты
+
+| Проект | 📝 Описание | 🛠 Стек | 🔗 Ссылка |
+|--------|-------------|---------|-----------|
+| **📸 Панорама из фото** | Склейка с использованием SIFT + Homography | OpenCV, NumPy | [🔗 Ссылка](#) |
+| **📊 Прогноз оттока** | Предсказание ухода клиентов | Pandas, XGBoost | [🔗 Ссылка](#) |
+| **🧠 Анализ тональности** | Классификация отзывов с RuBERT | PyTorch, Transformers | [🔗 Ссылка](#) |
+
+
+
